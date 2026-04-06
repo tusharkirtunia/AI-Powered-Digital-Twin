@@ -1,0 +1,30 @@
+{
+  "dataset": {
+    "rows": 18200,
+    "train_rows": 14560,
+    "test_rows": 3640,
+    "label_weights": {
+      "hrv": 0.45,
+      "sleep": 0.25,
+      "activity": 0.15,
+      "raw_score": 0.15
+    }
+  },
+  "selected_model": "gradient_boosting",
+  "auc": 0.9852272269854688,
+  "accuracy": 0.9318681318681319,
+  "f1": 0.9155888359428183,
+  "confusion_matrix": [
+    [
+      2047,
+      137
+    ],
+    [
+      111,
+      1345
+    ]
+  ],
+  "model_name": "gradient_boosting",
+  "cv_auc_mean": 0.9856134420312804,
+  "cv_auc_std": 0.0010722727716327568
+}

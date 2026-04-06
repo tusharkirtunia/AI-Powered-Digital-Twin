@@ -1,0 +1,32 @@
+{
+  "stage1": {
+    "rows_loaded": 303,
+    "rows_clean": 297,
+    "rows_dropped": 6,
+    "class_distribution": {
+      "0": 160,
+      "1": 137
+    }
+  },
+  "stage2": {
+    "heart_users_created": 297,
+    "wearable_users_created": 200,
+    "total_users_created": 497
+  },
+  "stage3": {
+    "health_records_inserted": 297
+  },
+  "stage4": {
+    "vitals_inserted": 5179055,
+    "rows_dropped_missing": 4945,
+    "rows_clipped_outliers": 114427,
+    "rows_dropped_outliers": 0
+  },
+  "table_counts": {
+    "users": 497,
+    "health_records": 297,
+    "vitals_timeseries": 5179055,
+    "risk_scores": 0,
+    "scenarios": 0
+  }
+}

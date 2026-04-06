@@ -1,0 +1,17 @@
+{
+  "heart": {
+    "path": "ml/models/heart_model.pkl",
+    "auc": 0.9129,
+    "trained_at": "2026-04-05T15:33:49.957887+00:00"
+  },
+  "sleep": {
+    "path": "ml/models/sleep_model.pkl",
+    "auc": 0.999,
+    "trained_at": "2026-04-05T15:33:49.957887+00:00"
+  },
+  "stress": {
+    "path": "ml/models/stress_model.pkl",
+    "auc": 0.9852,
+    "trained_at": "2026-04-05T15:33:49.957887+00:00"
+  }
+}

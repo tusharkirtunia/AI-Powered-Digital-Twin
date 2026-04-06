@@ -1,0 +1,49 @@
+{
+  "dataset": {
+    "rows": 18200,
+    "train_rows": 14560,
+    "test_rows": 3640,
+    "label_weights": {
+      "spo2": 0.3,
+      "hrv": 0.25,
+      "stress": 0.2,
+      "duration": 0.15,
+      "arousal": 0.1
+    }
+  },
+  "selected_model": "gradient_boosting",
+  "gradient_boosting": {
+    "auc": 0.9989509946640728,
+    "accuracy": 0.9837912087912087,
+    "f1": 0.9767441860465116,
+    "confusion_matrix": [
+      [
+        2342,
+        24
+      ],
+      [
+        35,
+        1239
+      ]
+    ],
+    "cv_auc_mean": 0.9985685150487289,
+    "cv_auc_std": 0.00037954075809618304
+  },
+  "logistic_regression": {
+    "auc": 0.9874305141784915,
+    "accuracy": 0.9409340659340659,
+    "f1": 0.9183440941891379,
+    "confusion_matrix": [
+      [
+        2216,
+        150
+      ],
+      [
+        65,
+        1209
+      ]
+    ],
+    "cv_auc_mean": 0.9868370825963849,
+    "cv_auc_std": 0.0006269290669650231
+  }
+}
